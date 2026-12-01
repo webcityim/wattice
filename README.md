@@ -2,20 +2,18 @@
 Wattice
 ----
 
-> A prototype using React.js and Calcit-js .
+> An index of Cirru UI prototype sources, built with Calcit.
 
-Containing:
-
-- component structure based on React.js ,
-- interpreter based on Calcit-js .
+The former runtime interpreter has been retired. The page links to the original
+demo sources; it does not execute them in the browser.
 
 Demo https://r.tiye.me/webcityim/wattice/ .
 
 演示视频 https://www.bilibili.com/video/BV1Sg41177sN/ .
 
-### Calcit 0.52.0
+### Calcit 0.53.0
 
-构建需要 Calcit 和 `@calcit/procs` 0.52.0。同仓库 PR 检查、构建并上传独立 COS 预览；服务器部署仅在主分支推送时执行。
+构建需要 Calcit 和 `@calcit/procs` 0.53.0。同仓库 PR 检查、构建并上传独立 COS 预览；服务器部署仅在主分支推送时执行。
 
 ### Usages
 
